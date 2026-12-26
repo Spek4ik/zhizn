@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9dfd0"/>
+      <stop offset=".55" stop-color="#dfcdb4"/>
+      <stop offset="1" stop-color="#cbb08d"/>
+    </linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3e9d8" stop-opacity=".2"/>
+      <stop offset=".35" stop-color="#f0e3cf" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#e6d3b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#mist)"/>
+  <g fill="#b39a7d" opacity=".45">
+    <rect x="120" y="170" width="10" height="260"/>
+    <rect x="205" y="200" width="8" height="230"/>
+    <rect x="300" y="160" width="9" height="270"/>
+    <rect x="470" y="180" width="10" height="250"/>
+    <rect x="575" y="205" width="8" height="225"/>
+    <rect x="660" y="175" width="9" height="255"/>
+  </g>
+  <rect y="400" width="800" height="200" fill="#b89a74"/>
+  <path d="M0 430 C160 415 320 425 480 420 C620 416 720 425 800 420 L800 600 L0 600 Z" fill="#a98a63" opacity=".7"/>
+  <path d="M392 420 C384 460 330 520 250 600 L560 600 C490 520 420 460 408 420 Z" fill="url(#path)"/>
+  <g fill="#7d6650">
+    <rect x="56" y="90" width="18" height="380" rx="4"/>
+    <rect x="168" y="140" width="12" height="320" rx="3" opacity=".8"/>
+    <rect x="726" y="90" width="18" height="380" rx="4"/>
+    <rect x="626" y="140" width="12" height="320" rx="3" opacity=".8"/>
+  </g>
+  <g fill="#8d6f4f">
+    <circle cx="70" cy="100" r="96" opacity=".92"/>
+    <circle cx="170" cy="60" r="80" opacity=".75"/>
+    <circle cx="-10" cy="30" r="70" opacity=".85"/>
+  </g>
+  <g fill="#96754f">
+    <circle cx="734" cy="100" r="96" opacity=".92"/>
+    <circle cx="640" cy="55" r="80" opacity=".75"/>
+    <circle cx="810" cy="40" r="70" opacity=".85"/>
+  </g>
+  <g fill="#a8835a" opacity=".7">
+    <circle cx="140" cy="150" r="50"/>
+    <circle cx="670" cy="150" r="50"/>
+  </g>
+  <g fill="#b08958">
+    <ellipse cx="300" cy="300" rx="7" ry="4" transform="rotate(-30 300 300)" opacity=".7"/>
+    <ellipse cx="480" cy="250" rx="6" ry="4" transform="rotate(25 480 250)" opacity=".6"/>
+    <ellipse cx="520" cy="360" rx="7" ry="4" transform="rotate(-15 520 360)" opacity=".7"/>
+    <ellipse cx="270" cy="390" rx="6" ry="4" transform="rotate(35 270 390)" opacity=".55"/>
+  </g>
+</svg>
