@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4e4cd"/>
+      <stop offset=".55" stop-color="#efc9a3"/>
+      <stop offset="1" stop-color="#e2a37e"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a8f9c"/>
+      <stop offset=".4" stop-color="#627086"/>
+      <stop offset="1" stop-color="#3d4a5e"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fbe3b8" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fbe3b8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="340" fill="url(#sky)"/>
+  <rect y="340" width="800" height="260" fill="url(#sea)"/>
+  <circle cx="400" cy="330" r="180" fill="url(#sunGlow)"/>
+  <circle cx="400" cy="336" r="70" fill="#f9dcae"/>
+  <path d="M0 340 H800" stroke="#e9b48d" stroke-width="2" opacity=".6"/>
+  <g fill="#f6d3a0">
+    <ellipse cx="400" cy="362" rx="90" ry="6" opacity=".75"/>
+    <ellipse cx="400" cy="386" rx="64" ry="5" opacity=".6"/>
+    <ellipse cx="400" cy="412" rx="46" ry="4" opacity=".5"/>
+    <ellipse cx="400" cy="442" rx="32" ry="4" opacity=".4"/>
+    <ellipse cx="400" cy="476" rx="22" ry="3" opacity=".3"/>
+  </g>
+  <g stroke="#a9b2bf" stroke-width="2" opacity=".28" fill="none" stroke-linecap="round">
+    <path d="M60 380 q30 -6 60 0 q30 6 60 0"/>
+    <path d="M600 402 q30 -6 60 0 q30 6 60 0"/>
+    <path d="M120 450 q30 -6 60 0 q30 6 60 0"/>
+    <path d="M560 480 q30 -6 60 0 q30 6 60 0"/>
+    <path d="M80 530 q34 -7 68 0 q34 7 68 0"/>
+    <path d="M540 545 q34 -7 68 0 q34 7 68 0"/>
+  </g>
+  <path d="M250 190 q10 -10 20 0 M276 205 q9 -9 18 0 M300 188 q8 -8 16 0" stroke="#8a6a55" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
