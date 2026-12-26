@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6efe4"/>
+      <stop offset=".55" stop-color="#eeddc6"/>
+      <stop offset="1" stop-color="#e2c5a0"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f6dfae" stop-opacity=".95"/>
+      <stop offset=".45" stop-color="#f2d5a2" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f2d5a2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c7ac8c"/>
+      <stop offset="1" stop-color="#b39778"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9c8168"/>
+      <stop offset="1" stop-color="#826a55"/>
+    </linearGradient>
+    <linearGradient id="near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5f4f41"/>
+      <stop offset="1" stop-color="#463a30"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1080" cy="400" r="340" fill="url(#sunGlow)"/>
+  <circle cx="1080" cy="400" r="96" fill="#f4ddb2" opacity=".95"/>
+  <path d="M0 610 C160 520 300 560 440 600 C600 500 760 520 920 590 C1080 500 1240 520 1420 590 C1500 560 1560 575 1600 590 L1600 900 L0 900 Z" fill="url(#far)" opacity=".75"/>
+  <path d="M0 680 C180 610 340 650 520 690 C700 610 900 630 1080 690 C1260 625 1440 640 1600 680 L1600 900 L0 900 Z" fill="url(#mid)" opacity=".9"/>
+  <path d="M0 770 C240 720 420 750 640 785 C880 735 1120 745 1360 790 C1460 770 1540 775 1600 780 L1600 900 L0 900 Z" fill="url(#near)"/>
+  <ellipse cx="520" cy="640" rx="420" ry="26" fill="#f7efe2" opacity=".35"/>
+  <ellipse cx="1150" cy="720" rx="480" ry="30" fill="#f7efe2" opacity=".28"/>
+  <ellipse cx="260" cy="760" rx="360" ry="24" fill="#f7efe2" opacity=".18"/>
+</svg>
