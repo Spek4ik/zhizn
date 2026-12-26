@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Жизнь — философские мысли о жизни</title>
+  <meta name="description" content="«Жизнь» — небольшой сборник философских мыслей о времени, счастье и пути. Читайте неспешно.">
+  <meta name="theme-color" content="#f7f4ee">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <!-- Шапка -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Жизнь — на главную">Жизнь<span class="logo-dot">.</span></a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="index.html" class="active" aria-current="page">Главная</a>
+        <a href="#thoughts">Мысли</a>
+        <a href="#gallery">Галерея</a>
+        <a href="about.html">О нас</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/img/hero.svg" alt="">
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow reveal">Философия повседневности</p>
+        <h1 class="reveal">Жизнь — это то, что происходит <em>сейчас</em></h1>
+        <p class="hero-text reveal">Небольшой сборник мыслей о времени, счастье и пути. Без спешки. Без лишних слов. Только то, о чём стоит подумать.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#thoughts">Читать мысли</a>
+          <a class="btn btn-ghost" href="about.html">О сайте</a>
+        </div>
+      </div>
+
+      <a class="hero-scroll" href="#thoughts" aria-label="Прокрутить к мыслям">Листайте</a>
+    </section>
+
+    <!-- Мысль дня -->
+    <section class="daily" aria-label="Мысль дня">
+      <div class="container">
+        <div class="daily-card reveal">
+          <p class="eyebrow">Мысль дня</p>
+          <blockquote class="daily-quote" id="dailyQuote">Смысл жизни не находят — его создают, день за днём, из малых дел и искренних слов.</blockquote>
+          <div class="daily-footer">
+            <span class="tag" id="dailyTag">О жизни</span>
+            <button class="btn btn-small" id="dailyBtn" type="button">Другая мысль</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Мысли -->
+    <section class="section" id="thoughts">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Сборник</p>
+          <h2>Мысли о жизни</h2>
+          <p class="section-sub">Двенадцать коротких размышлений — о времени, счастье, пути и о том, что по-настоящему важно.</p>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Фильтр мыслей по теме">
+          <button class="filter-btn active" type="button" data-filter="all">Все</button>
+          <button class="filter-btn" type="button" data-filter="life">О жизни</button>
+          <button class="filter-btn" type="button" data-filter="time">О времени</button>
+          <button class="filter-btn" type="button" data-filter="happiness">О счастье</button>
+          <button class="filter-btn" type="button" data-filter="path">О пути</button>
+        </div>
+
+        <div class="thoughts-grid" id="thoughtsGrid">
+          <article class="thought-card reveal" data-category="life">
+            <span class="thought-num">01</span>
+            <blockquote>Мы становимся теми, о ком думаем, и тем, чем наполняем свои дни.</blockquote>
+            <span class="tag">О жизни</span>
+          </article>
+
+          <article class="thought-card reveal" data-category="time">
+            <span class="thought-num">02</span>
+            <blockquote>Время — единственная валюта, которую нельзя заработать обратно. Тратьте её на то, что останется в памяти.</blockquote>
+            <span class="tag">О времени</span>
+          </article>
+
+          <article class="thought-card reveal" data-category="happiness">
+            <span class="thought-num">03</span>
+            <blockquote>Счастье — это не станция назначения, а способ смотреть по сторонам.</blockquote>
+            <span class="tag">О счастье</span>
+          </article>
+
+          <article class="thought-card reveal" data-category="path">
+            <span class="thought-num">04</span>
+            <blockquote>Жизнь не ждёт, пока мы будем готовы. Она начинается ровно в тот момент, когда мы делаем первый шаг.</blockquote>
+            <span class="tag">О пути</span>
+          </article>
+
+          <article class="thought-card reveal" data-category="life">
+            <span class="thought-num">05</span>
+            <blockquote>Тишина — это не отсутствие звука. Это место, где наконец слышно себя.</blockquote>
+            <span class="tag">О жизни</span>
+          </article>
+
+          <article class="thought-card reveal" data-category="life">
+            <span class="thought-num">06</span>
+            <blockquote>Самое важное обычно происходит не по плану. Оставьте в расписании место для чуда.</blockquote>
+            <span class="tag">О жизни</span>
+          </article>
+
+          <article class="thought-card reveal" data-category="time">
+            <span class="thought-num">07</span>
+            <blockquote>Мгновение становится вечностью, когда мы проживаем его по-настоящему.</blockquote>
+            <span class="tag">О времени</span>
+          </article>
+
+          <article class="thought-card reveal" data-category="time">
+            <span class="thought-num">08</span>
+            <blockquote>Прошлое — это опыт, а не приговор. Смотрите в него, чтобы идти, а не чтобы стоять.</blockquote>
+            <span class="tag">О времени</span>
+          </article>
+
+          <article class="thought-card reveal" data-category="happiness">
+            <span class="thought-num">09</span>
+            <blockquote>Радость живёт в мелочах: в утреннем свете, в чашке чая, в разговоре по душам. Не откладывайте её на потом.</blockquote>
+            <span class="tag">О счастье</span>
+          </article>
+
+          <article class="thought-card reveal" data-category="path">
+            <span class="thought-num">10</span>
+            <blockquote>Дорога важнее пункта назначения. Именно в пути мы узнаём, кто мы на самом деле.</blockquote>
+            <span class="tag">О пути</span>
+          </article>
+
+          <article class="thought-card reveal" data-category="life">
+            <span class="thought-num">11</span>
+            <blockquote>Смысл жизни не находят — его создают, день за днём, из малых дел и искренних слов.</blockquote>
+            <span class="tag">О жизни</span>
+          </article>
+
+          <article class="thought-card reveal" data-category="path">
+            <span class="thought-num">12</span>
+            <blockquote>Каждый поворот добавляет к портрету того, кем вы становитесь. Не бойтесь свернуть.</blockquote>
+            <span class="tag">О пути</span>
+          </article>
+        </div>
+
+        <p class="thoughts-empty" id="thoughtsEmpty" hidden>В этой теме пока нет мыслей.</p>
+      </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Галерея</p>
+          <h2>Образы, в которых живут мысли</h2>
+          <p class="section-sub">Пять тихих пейзажей — иллюстраций к размышлениям о жизни. Нажмите на любой, чтобы рассмотреть.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item reveal" type="button"
+            data-src="assets/img/gallery-1.svg"
+            data-title="Дерево в поле"
+            data-alt="Одинокое дерево в поле на рассвете"
+            data-text="Одиночество — это не пустота, а пространство для встречи с собой.">
+            <img src="assets/img/gallery-1.svg" alt="Одинокое дерево в поле на рассвете" loading="lazy">
+            <span class="gallery-caption">
+              <strong>Дерево в поле</strong>
+              <span>Одиночество — это пространство для встречи с собой</span>
+            </span>
+          </button>
+
+          <button class="gallery-item reveal" type="button"
+            data-src="assets/img/gallery-2.svg"
+            data-title="Тропа в лесу"
+            data-alt="Тропинка, уходящая в осенний лес"
+            data-text="У каждой дороги есть смысл. Даже если она ведёт в никуда — она ведёт к себе.">
+            <img src="assets/img/gallery-2.svg" alt="Тропинка, уходящая в осенний лес" loading="lazy">
+            <span class="gallery-caption">
+              <strong>Тропа в лесу</strong>
+              <span>Каждая дорога ведёт к себе</span>
+            </span>
+          </button>
+
+          <button class="gallery-item reveal" type="button"
+            data-src="assets/img/gallery-3.svg"
+            data-title="Море на закате"
+            data-alt="Спокойное море и солнце над горизонтом на закате"
+            data-text="Горизонт — это обещание, что завтра будет.">
+            <img src="assets/img/gallery-3.svg" alt="Спокойное море и солнце над горизонтом на закате" loading="lazy">
+            <span class="gallery-caption">
+              <strong>Море на закате</strong>
+              <span>Горизонт — обещание, что завтра будет</span>
+            </span>
+          </button>
+
+          <button class="gallery-item reveal" type="button"
+            data-src="assets/img/gallery-4.svg"
+            data-title="Звёздная ночь"
+            data-alt="Звёздное небо с молодой луной над тёмными холмами"
+            data-text="Звёзды светят и тем, кто не поднимает глаз. Жизнь щедра без условий.">
+            <img src="assets/img/gallery-4.svg" alt="Звёздное небо с молодой луной над тёмными холмами" loading="lazy">
+            <span class="gallery-caption">
+              <strong>Звёздная ночь</strong>
+              <span>Жизнь щедра без условий</span>
+            </span>
+          </button>
+
+          <button class="gallery-item reveal" type="button"
+            data-src="assets/img/gallery-5.svg"
+            data-title="Свет в окне"
+            data-alt="Тёплый фонарь на подоконнике в сумерках"
+            data-text="Тёплый свет в окне — это и есть дом: место, куда хочется возвращаться.">
+            <img src="assets/img/gallery-5.svg" alt="Тёплый фонарь на подоконнике в сумерках" loading="lazy">
+            <span class="gallery-caption">
+              <strong>Свет в окне</strong>
+              <span>Дом — место, куда хочется возвращаться</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- О нас (тизер) -->
+    <section class="about-teaser">
+      <div class="container about-teaser-inner">
+        <div class="reveal">
+          <p class="eyebrow">О нас</p>
+          <h2>Сайт, который никуда не торопит</h2>
+          <p>«Жизнь» — это место для неспешного чтения и размышления. Мы собираем короткие мысли, которые помогают остановиться, выдохнуть и посмотреть на привычное под другим углом.</p>
+          <a class="btn btn-primary" href="about.html">Подробнее о нас</a>
+        </div>
+        <blockquote class="big-quote reveal">«Не нужно спешить. Нужно просто не проходить мимо.»</blockquote>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="index.html" aria-label="Жизнь — на главную">Жизнь<span class="logo-dot">.</span></a>
+      <p class="footer-note">Философские мысли о жизни. Читайте неспешно.</p>
+      <p class="footer-copy">© <span id="year">2026</span> Жизнь</p>
+    </div>
+  </footer>
+
+  <!-- Лайтбокс галереи -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр иллюстрации" hidden>
+    <button class="lightbox-close" id="lbClose" type="button" aria-label="Закрыть просмотр">&times;</button>
+    <button class="lightbox-nav prev" id="lbPrev" type="button" aria-label="Предыдущая иллюстрация">&#8592;</button>
+
+    <figure class="lightbox-figure">
+      <img id="lbImg" src="" alt="">
+      <figcaption>
+        <h3 id="lbTitle"></h3>
+        <p id="lbText"></p>
+      </figcaption>
+    </figure>
+
+    <button class="lightbox-nav next" id="lbNext" type="button" aria-label="Следующая иллюстрация">&#8594;</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
